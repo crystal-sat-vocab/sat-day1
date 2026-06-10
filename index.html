@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAT Day1 29词 真人感发音网页</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "Microsoft YaHei", sans-serif;
+  background: #f4f6f8;
+  color: #111;
+  line-height: 1.65;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 18px 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  z-index: 10;
+}
+header h1 {
+  font-size: 22px;
+  margin: 0 0 6px 0;
+}
+header p {
+  margin: 0;
+  color: #666;
+  font-size: 15px;
+}
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 14px;
+}
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  margin: 18px 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,.08);
+}
+.topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+h2 {
+  font-size: 34px;
+  margin: 0 0 16px 0;
+}
+.sound {
+  width: 100%;
+  display: block;
+  font-size: 28px;
+  font-weight: 650;
+  padding: 14px 12px;
+  margin: 6px 0 20px;
+  background: #fff;
+  border: 2px solid #e2e2e2;
+  border-radius: 14px;
+  cursor: pointer;
+  text-align: left;
+}
+.sound:active, .smallbtn:active {
+  transform: scale(.99);
+}
+.icon {
+  margin-right: 8px;
+}
+.word {
+  border-bottom: 1px dotted #888;
+}
+.hint {
+  font-weight: 520;
+  color: #333;
+}
+.sentence {
+  font-size: 24px;
+  line-height: 1.45;
+}
+p {
+  font-size: 24px;
+  margin: 16px 0;
+}
+.info {
+  border-left: 5px solid #ddd;
+  padding-left: 14px;
+}
+.sub {
+  margin-top: 28px;
+}
+.smallbtn {
+  border: 0;
+  border-radius: 999px;
+  padding: 9px 14px;
+  font-size: 16px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.footer {
+  text-align: center;
+  color: #666;
+  padding: 28px 10px 40px;
+}
+@media (max-width: 600px) {
+  .container { padding: 10px; }
+  .card { padding: 20px 16px; border-radius: 18px; }
+  h2 { font-size: 30px; }
+  .sound { font-size: 24px; padding: 13px 10px; }
+  .sentence { font-size: 21px; }
+  p { font-size: 21px; }
+  header h1 { font-size: 20px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>SAT 高频1000词｜Day 1 发音网页</h1>
+  <p>点 🔊 听单词和例句；点“连读”可连续播放单词+例句。</p>
+</header>
+
+<main class="container">
+
+<article class="card">
+  <div class="topline">
+    <h2>1. abase</h2>
+    <button class="smallbtn" onclick="playBoth('abase','The rude comment seemed to abase him in front of the class.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abase', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abase</span>
+    <span class="hint">(uh-BAYS)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>贬低，羞辱</p>
+    <p><b>英文：</b>to humiliate or lower</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The rude comment seemed to abase him in front of the class.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The rude comment seemed to abase him in front of the class.</span>
+  </button>
+
+  <p><b>例句：</b><br>The rude comment seemed to abase him in front of the class.</p>
+  <p><b>中文翻译：</b><br>那句无礼的话似乎让他在全班面前受到羞辱。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>2. abate</h2>
+    <button class="smallbtn" onclick="playBoth('abate','The storm began to abate after midnight.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abate', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abate</span>
+    <span class="hint">(uh-BAYT)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>减弱，减少</p>
+    <p><b>英文：</b>to lessen or reduce</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The storm began to abate after midnight.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The storm began to abate after midnight.</span>
+  </button>
+
+  <p><b>例句：</b><br>The storm began to abate after midnight.</p>
+  <p><b>中文翻译：</b><br>暴风雨在午夜后开始减弱。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>3. abdicate</h2>
+    <button class="smallbtn" onclick="playBoth('abdicate','The king chose to abdicate the throne.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abdicate', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abdicate</span>
+    <span class="hint">(AB-di-kayt)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>退位，放弃职位</p>
+    <p><b>英文：</b>to give up a position of power</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The king chose to abdicate the throne.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The king chose to abdicate the throne.</span>
+  </button>
+
+  <p><b>例句：</b><br>The king chose to abdicate the throne.</p>
+  <p><b>中文翻译：</b><br>国王选择退位。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>4. abduct</h2>
+    <button class="smallbtn" onclick="playBoth('abduct','The police acted quickly after criminals tried to abduct the child.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abduct', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abduct</span>
+    <span class="hint">(ab-DUKT)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>绑架，劫持</p>
+    <p><b>英文：</b>to take away by force</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The police acted quickly after criminals tried to abduct the child.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The police acted quickly after criminals tried to abduct the child.</span>
+  </button>
+
+  <p><b>例句：</b><br>The police acted quickly after criminals tried to abduct the child.</p>
+  <p><b>中文翻译：</b><br>罪犯试图绑架孩子后，警方迅速采取行动。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>5. aberration</h2>
+    <button class="smallbtn" onclick="playBoth('aberration','The warm winter was an aberration, not the new climate pattern.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('aberration', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">aberration</span>
+    <span class="hint">(ab-uh-RAY-shun)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>偏离常态，反常现象</p>
+    <p><b>英文：</b>something different from the norm</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The warm winter was an aberration, not the new climate pattern.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The warm winter was an aberration, not the new climate pattern.</span>
+  </button>
+
+  <p><b>例句：</b><br>The warm winter was an aberration, not the new climate pattern.</p>
+  <p><b>中文翻译：</b><br>这个温暖的冬天是一种反常现象，并不是新的气候模式。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>6. abet</h2>
+    <button class="smallbtn" onclick="playBoth('abet','No one should abet cheating during an exam.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abet', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abet</span>
+    <span class="hint">(uh-BET)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>帮助，怂恿</p>
+    <p><b>英文：</b>to aid or encourage</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('No one should abet cheating during an exam.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>No one should abet cheating during an exam.</span>
+  </button>
+
+  <p><b>例句：</b><br>No one should abet cheating during an exam.</p>
+  <p><b>中文翻译：</b><br>任何人都不应该怂恿考试作弊。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>7. abhor</h2>
+    <button class="smallbtn" onclick="playBoth('abhor','Many people abhor cruelty to animals.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abhor', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abhor</span>
+    <span class="hint">(ab-HOR)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>厌恶，憎恨</p>
+    <p><b>英文：</b>to hate deeply</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('Many people abhor cruelty to animals.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>Many people abhor cruelty to animals.</span>
+  </button>
+
+  <p><b>例句：</b><br>Many people abhor cruelty to animals.</p>
+  <p><b>中文翻译：</b><br>许多人憎恨虐待动物的行为。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>8. abide</h2>
+    <button class="smallbtn" onclick="playBoth('abide','All students must abide by the school rules.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abide', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abide</span>
+    <span class="hint">(uh-BYD)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>遵守，忍受</p>
+    <p><b>英文：</b>to tolerate or follow</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('All students must abide by the school rules.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>All students must abide by the school rules.</span>
+  </button>
+
+  <p><b>例句：</b><br>All students must abide by the school rules.</p>
+  <p><b>中文翻译：</b><br>所有学生都必须遵守学校规定。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>9. abject</h2>
+    <button class="smallbtn" onclick="playBoth('abject','After losing his job, he felt abject and hopeless.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abject', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abject</span>
+    <span class="hint">(AB-jekt)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>悲惨的，可怜的</p>
+    <p><b>英文：</b>miserable and pitiful</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('After losing his job, he felt abject and hopeless.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>After losing his job, he felt abject and hopeless.</span>
+  </button>
+
+  <p><b>例句：</b><br>After losing his job, he felt abject and hopeless.</p>
+  <p><b>中文翻译：</b><br>失去工作后，他感到悲惨而绝望。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>10. abjure</h2>
+    <button class="smallbtn" onclick="playBoth('abjure','She decided to abjure all dishonest practices.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abjure', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abjure</span>
+    <span class="hint">(ab-JOOR)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>公开放弃，断绝</p>
+    <p><b>英文：</b>to reject or renounce</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('She decided to abjure all dishonest practices.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>She decided to abjure all dishonest practices.</span>
+  </button>
+
+  <p><b>例句：</b><br>She decided to abjure all dishonest practices.</p>
+  <p><b>中文翻译：</b><br>她决定公开放弃所有不诚实的做法。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>11. abnegation</h2>
+    <button class="smallbtn" onclick="playBoth('abnegation','His life of abnegation impressed everyone in the village.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abnegation', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abnegation</span>
+    <span class="hint">(ab-ni-GAY-shun)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>克己，舍弃自我享受</p>
+    <p><b>英文：</b>self-denial</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('His life of abnegation impressed everyone in the village.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>His life of abnegation impressed everyone in the village.</span>
+  </button>
+
+  <p><b>例句：</b><br>His life of abnegation impressed everyone in the village.</p>
+  <p><b>中文翻译：</b><br>他克己的生活打动了村里的每个人。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>12. abort</h2>
+    <button class="smallbtn" onclick="playBoth('abort','The team had to abort the mission because of bad weather.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abort', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abort</span>
+    <span class="hint">(uh-BORT)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>中止，夭折</p>
+    <p><b>英文：</b>to stop before completion</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The team had to abort the mission because of bad weather.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The team had to abort the mission because of bad weather.</span>
+  </button>
+
+  <p><b>例句：</b><br>The team had to abort the mission because of bad weather.</p>
+  <p><b>中文翻译：</b><br>由于天气恶劣，团队不得不中止任务。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>13. abridge</h2>
+    <button class="smallbtn" onclick="playBoth('abridge','The editor chose to abridge the article for the newspaper.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abridge', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abridge</span>
+    <span class="hint">(uh-BRIJ)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>删减，缩短</p>
+    <p><b>英文：</b>to shorten by cutting</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The editor chose to abridge the article for the newspaper.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The editor chose to abridge the article for the newspaper.</span>
+  </button>
+
+  <p><b>例句：</b><br>The editor chose to abridge the article for the newspaper.</p>
+  <p><b>中文翻译：</b><br>编辑选择删减这篇文章以便刊登在报纸上。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>14. abrogate</h2>
+    <button class="smallbtn" onclick="playBoth('abrogate','The court may abrogate an unfair rule.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abrogate', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abrogate</span>
+    <span class="hint">(AB-ro-gayt)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>废除，撤销</p>
+    <p><b>英文：</b>to abolish by authority</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The court may abrogate an unfair rule.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The court may abrogate an unfair rule.</span>
+  </button>
+
+  <p><b>例句：</b><br>The court may abrogate an unfair rule.</p>
+  <p><b>中文翻译：</b><br>法院可以撤销不公平的规则。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>15. abscond</h2>
+    <button class="smallbtn" onclick="playBoth('abscond','The thief tried to abscond with the stolen jewelry.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abscond', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abscond</span>
+    <span class="hint">(ab-SKOND)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>逃匿，潜逃</p>
+    <p><b>英文：</b>to sneak away and hide</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The thief tried to abscond with the stolen jewelry.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The thief tried to abscond with the stolen jewelry.</span>
+  </button>
+
+  <p><b>例句：</b><br>The thief tried to abscond with the stolen jewelry.</p>
+  <p><b>中文翻译：</b><br>小偷试图带着偷来的珠宝潜逃。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>16. absolution</h2>
+    <button class="smallbtn" onclick="playBoth('absolution','The judge’s new ruling gave him absolution.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('absolution', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">absolution</span>
+    <span class="hint">(ab-suh-LOO-shun)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>赦免，免罪</p>
+    <p><b>英文：</b>freedom from blame or guilt</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The judge’s new ruling gave him absolution.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The judge’s new ruling gave him absolution.</span>
+  </button>
+
+  <p><b>例句：</b><br>The judge’s new ruling gave him absolution.</p>
+  <p><b>中文翻译：</b><br>法官的新裁决使他免于罪责。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>17. abstain</h2>
+    <button class="smallbtn" onclick="playBoth('abstain','He decided to abstain from junk food for a month.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abstain', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abstain</span>
+    <span class="hint">(ab-STAYN)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>戒除，弃权</p>
+    <p><b>英文：</b>to choose not to do something</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('He decided to abstain from junk food for a month.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>He decided to abstain from junk food for a month.</span>
+  </button>
+
+  <p><b>例句：</b><br>He decided to abstain from junk food for a month.</p>
+  <p><b>中文翻译：</b><br>他决定一个月不吃垃圾食品。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>18. abstruse</h2>
+    <button class="smallbtn" onclick="playBoth('abstruse','The professor’s theory sounded too abstruse for beginners.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('abstruse', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">abstruse</span>
+    <span class="hint">(ab-STROOS)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>难懂的，深奥的</p>
+    <p><b>英文：</b>hard to understand</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The professor’s theory sounded too abstruse for beginners.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The professor’s theory sounded too abstruse for beginners.</span>
+  </button>
+
+  <p><b>例句：</b><br>The professor’s theory sounded too abstruse for beginners.</p>
+  <p><b>中文翻译：</b><br>教授的理论对初学者来说听起来太深奥了。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>19. accede</h2>
+    <button class="smallbtn" onclick="playBoth('accede','The principal finally acceded to the students’ request.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accede', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accede</span>
+    <span class="hint">(ak-SEED)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>同意，答应</p>
+    <p><b>英文：</b>to agree</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The principal finally acceded to the students’ request.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The principal finally acceded to the students’ request.</span>
+  </button>
+
+  <p><b>例句：</b><br>The principal finally acceded to the students’ request.</p>
+  <p><b>中文翻译：</b><br>校长最终同意了学生们的请求。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>20. accentuate</h2>
+    <button class="smallbtn" onclick="playBoth('accentuate','Use this example to accentuate your main point.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accentuate', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accentuate</span>
+    <span class="hint">(ak-SEN-choo-ayt)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>强调，突出</p>
+    <p><b>英文：</b>to emphasize or highlight</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('Use this example to accentuate your main point.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>Use this example to accentuate your main point.</span>
+  </button>
+
+  <p><b>例句：</b><br>Use this example to accentuate your main point.</p>
+  <p><b>中文翻译：</b><br>用这个例子来突出你的主要观点。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>21. accessible</h2>
+    <button class="smallbtn" onclick="playBoth('accessible','The online lessons make learning more accessible.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accessible', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accessible</span>
+    <span class="hint">(ak-SESS-uh-bul)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>可得到的，可接近的</p>
+    <p><b>英文：</b>obtainable or reachable</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The online lessons make learning more accessible.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The online lessons make learning more accessible.</span>
+  </button>
+
+  <p><b>例句：</b><br>The online lessons make learning more accessible.</p>
+  <p><b>中文翻译：</b><br>在线课程让学习变得更容易获得。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>22. acclaim</h2>
+    <button class="smallbtn" onclick="playBoth('acclaim','The young singer won acclaim after the concert.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('acclaim', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">acclaim</span>
+    <span class="hint">(uh-KLAYM)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>称赞，赞誉</p>
+    <p><b>英文：</b>high praise</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The young singer won acclaim after the concert.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The young singer won acclaim after the concert.</span>
+  </button>
+
+  <p><b>例句：</b><br>The young singer won acclaim after the concert.</p>
+  <p><b>中文翻译：</b><br>这位年轻歌手在音乐会后赢得了赞誉。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>23. accolade</h2>
+    <button class="smallbtn" onclick="playBoth('accolade','She received an accolade for her research.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accolade', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accolade</span>
+    <span class="hint">(AK-uh-layd)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>荣誉，嘉奖</p>
+    <p><b>英文：</b>special praise or honor</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('She received an accolade for her research.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>She received an accolade for her research.</span>
+  </button>
+
+  <p><b>例句：</b><br>She received an accolade for her research.</p>
+  <p><b>中文翻译：</b><br>她因自己的研究获得了嘉奖。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>24. accommodating</h2>
+    <button class="smallbtn" onclick="playBoth('accommodating','The hotel staff were very accommodating to guests.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accommodating', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accommodating</span>
+    <span class="hint">(uh-KOM-uh-day-ting)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>乐于助人的，随和的</p>
+    <p><b>英文：</b>helpful and obliging</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The hotel staff were very accommodating to guests.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The hotel staff were very accommodating to guests.</span>
+  </button>
+
+  <p><b>例句：</b><br>The hotel staff were very accommodating to guests.</p>
+  <p><b>中文翻译：</b><br>酒店员工对客人非常乐于帮助。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>25. accord</h2>
+    <button class="smallbtn" onclick="playBoth('accord','The two sides finally reached an accord.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accord', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accord</span>
+    <span class="hint">(uh-KORD)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>协议，一致</p>
+    <p><b>英文：</b>agreement or harmony</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The two sides finally reached an accord.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The two sides finally reached an accord.</span>
+  </button>
+
+  <p><b>例句：</b><br>The two sides finally reached an accord.</p>
+  <p><b>中文翻译：</b><br>双方最终达成协议。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>26. accost</h2>
+    <button class="smallbtn" onclick="playBoth('accost','A reporter tried to accost the actor outside the theater.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accost', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accost</span>
+    <span class="hint">(uh-KOST)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>上前质问，搭讪</p>
+    <p><b>英文：</b>to confront or approach boldly</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('A reporter tried to accost the actor outside the theater.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>A reporter tried to accost the actor outside the theater.</span>
+  </button>
+
+  <p><b>例句：</b><br>A reporter tried to accost the actor outside the theater.</p>
+  <p><b>中文翻译：</b><br>一名记者试图在剧院外上前质问那位演员。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>27. accretion</h2>
+    <button class="smallbtn" onclick="playBoth('accretion','The island grew through the accretion of sand.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('accretion', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">accretion</span>
+    <span class="hint">(uh-KREE-shun)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>逐渐增加，积累</p>
+    <p><b>英文：</b>slow growth by addition</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('The island grew through the accretion of sand.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>The island grew through the accretion of sand.</span>
+  </button>
+
+  <p><b>例句：</b><br>The island grew through the accretion of sand.</p>
+  <p><b>中文翻译：</b><br>这座岛通过沙子的逐渐堆积而扩大。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>28. acerbic</h2>
+    <button class="smallbtn" onclick="playBoth('acerbic','Her acerbic remarks hurt the whole team.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('acerbic', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">acerbic</span>
+    <span class="hint">(uh-SER-bik)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>尖刻的，刻薄的</p>
+    <p><b>英文：</b>sharp, bitter, or biting</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('Her acerbic remarks hurt the whole team.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>Her acerbic remarks hurt the whole team.</span>
+  </button>
+
+  <p><b>例句：</b><br>Her acerbic remarks hurt the whole team.</p>
+  <p><b>中文翻译：</b><br>她尖刻的话伤害了整个团队。</p>
+</article>
+
+<article class="card">
+  <div class="topline">
+    <h2>29. acquiesce</h2>
+    <button class="smallbtn" onclick="playBoth('acquiesce','He chose to acquiesce rather than argue further.')">▶ 连读</button>
+  </div>
+
+  <button class="sound" onclick="speak('acquiesce', 0.78)">
+    <span class="icon">🔊</span>
+    <span class="word">acquiesce</span>
+    <span class="hint">(ak-wee-ESS)</span>
+  </button>
+
+  <div class="info">
+    <p><b>中文：</b>默许，勉强同意</p>
+    <p><b>英文：</b>to agree without protesting</p>
+  </div>
+
+  <p class="sub"><b>例句发音：</b></p>
+  <button class="sound sentence" onclick="speak('He chose to acquiesce rather than argue further.', 0.82)">
+    <span class="icon">🔊</span>
+    <span>He chose to acquiesce rather than argue further.</span>
+  </button>
+
+  <p><b>例句：</b><br>He chose to acquiesce rather than argue further.</p>
+  <p><b>中文翻译：</b><br>他选择勉强同意，而不是继续争辩。</p>
+</article>
+
+<div class="footer">End of Day 1 · 29 Words</div>
+</main>
+
+<script>
+let selectedVoice = null;
+
+function loadVoice() {
+  const voices = window.speechSynthesis.getVoices();
+  selectedVoice =
+    voices.find(v => v.lang === 'en-US' && /Samantha|Ava|Allison|Susan|Jenny|Aria|Google US English|Microsoft/i.test(v.name)) ||
+    voices.find(v => v.lang === 'en-US') ||
+    voices.find(v => v.lang && v.lang.startsWith('en')) ||
+    null;
+}
+
+if ('speechSynthesis' in window) {
+  loadVoice();
+  window.speechSynthesis.onvoiceschanged = loadVoice;
+}
+
+function speak(text, rate=0.82, onend=null) {
+  if (!('speechSynthesis' in window)) {
+    alert('这个浏览器不支持语音朗读。请用 Safari、Chrome 或 Edge 打开。');
+    return;
+  }
+  window.speechSynthesis.cancel();
+  loadVoice();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = rate;
+  u.pitch = 1;
+  u.volume = 1;
+  if (selectedVoice) u.voice = selectedVoice;
+  if (onend) u.onend = onend;
+  window.speechSynthesis.speak(u);
+}
+
+function playBoth(word, sentence) {
+  if (!('speechSynthesis' in window)) {
+    alert('这个浏览器不支持语音朗读。请用 Safari、Chrome 或 Edge 打开。');
+    return;
+  }
+  window.speechSynthesis.cancel();
+  loadVoice();
+
+  const u1 = new SpeechSynthesisUtterance(word);
+  u1.lang = 'en-US';
+  u1.rate = 0.76;
+  u1.pitch = 1;
+  if (selectedVoice) u1.voice = selectedVoice;
+
+  const u2 = new SpeechSynthesisUtterance(sentence);
+  u2.lang = 'en-US';
+  u2.rate = 0.82;
+  u2.pitch = 1;
+  if (selectedVoice) u2.voice = selectedVoice;
+
+  u1.onend = () => setTimeout(() => window.speechSynthesis.speak(u2), 350);
+  window.speechSynthesis.speak(u1);
+}
+</script>
+</body>
+</html>
